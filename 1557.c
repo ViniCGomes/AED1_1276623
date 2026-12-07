@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : <<<Vinicius Cesar Gomes>>>
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<1157>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/<<1557>>
 Data        : 07/12/2026
 Objetivo    : Sintaxe ponteiros
 Dificuldade : <<<>>>

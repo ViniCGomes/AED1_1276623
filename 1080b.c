@@ -14,8 +14,7 @@ Uso de IA   : <<<Uso apos para conferencia de logica arrumar erros de sintaxe e 
 
 int main(){
     
-    int T;
-    scanf("%d", &T);
+    int T = 100;
 
     int *Vet = (int*) malloc(T*sizeof(int));
 

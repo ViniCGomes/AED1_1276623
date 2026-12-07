@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : <<<Vinicius Cesar Gomes>>>
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/<<1180>>
+Data        : 25/08/2026
+Objetivo    : 
+Dificuldade : <<<>>>
+Uso de IA   : <<<Nao>>>
+-----------------------------------------------------------------------------------------------------------------*/
 #include <stdio.h>
 #include <stdlib.h>
 int main(){
@@ -17,7 +27,7 @@ int main(){
         }
     }
     printf("Menor valor: %d\n", menor);
-    printf("Posicao: %d ",pos_menor);
+    printf("Posicao: %d\n",pos_menor);
     free(numbers_list);
     return 0;
 }

@@ -85,6 +85,7 @@ int main() {
     // Tempo Total percorrido pelo carteiro
     printf("%lld\n", tempo_total);
 
+    /*
     //No Beecrowd foi utilizado apenas ateh aqui -------------------------------------------- 
     printf("\n--- Medicao de Desempenho ---\n");
     printf("Repeticoes: %d\n", REPETICOES);
@@ -93,6 +94,7 @@ int main() {
     printf("Tempo medio por repeticao:\n");
     printf("  %.6f microssegundos\n", (tempo * 1000000.0) / REPETICOES);
     //----------------------------------------------------------------------------------------
+    */
     free(casas);
     free(encomendas);
     
